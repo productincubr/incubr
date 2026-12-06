@@ -6,5 +6,11 @@ services:
     staticPublishPath: frontend/dist
     routes:
       - type: rewrite
+        source: /build
+        destination: /build/index.html
+      - type: rewrite
+        source: /build/*
+        destination: /build/index.html
+      - type: rewrite
         source: /*
         destination: /index.html
